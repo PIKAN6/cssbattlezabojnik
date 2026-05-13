@@ -1,0 +1,141 @@
+.page{
+    display: flex;
+    width: 1910px;
+    height: 2000px;
+    background: cadetblue;
+}
+
+.site-header{
+    display: flex;
+    height: 100px;
+    background: white;
+    width: 100%;
+    gap: 1450px;
+}
+
+.logo img{
+    display: block;
+    margin: auto;
+    height: 100px;
+    width: auto;
+
+}
+
+.menu-button{
+    display: flex;
+    width: 100px;
+    height: 100px;
+    justify-content: center;
+    background: transparent;
+    border-color: transparent;
+    font-size: 50px;
+
+
+}
+.menu-button:hover{}
+.hero-image{
+    display: flex;
+    width: 1910px;
+    position: absolute;
+    z-index: 1;
+}
+
+.hero-content{
+    position: absolute;
+    z-index: 2;
+    top: 23%;
+    left: 5%;
+    background: black;
+    border-radius: 20px;
+    padding: 20px;
+    height: 350px;
+    width: 500px;
+}
+
+.hero-title{
+    margin-bottom: 40px;
+    color: cadetblue;
+    font-size: 50px;
+}
+
+.hero-content p{
+    color: white;
+    font-size: 18px;
+}
+
+* {
+    font-family: Arial; sans-serif;
+}
+
+.hero-button{
+    display: inline-block;
+    padding: 12px 30px;
+    border: 1px solid #fff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.hero-credit{
+    padding-bottom: 20px;
+    text-decoration: none;
+}
+
+.features-section {
+    background-color: #93b1b9;
+    padding: 60px 10%;
+}
+
+.features-container{
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    top: 70%;
+}
+
+.feature-card{
+    height: 500px;
+    width: 430px;
+    border-radius: 10px;
+    background: white;
+    z-index:1;
+}
+
+
+.feature-title{
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+}
+
+.feature-text{
+    position: relative;
+    left: 27%;
+    top: 8%;
+    display: flex;
+    width: 200px;
+    text-align: center;
+    color: darkgray;
+    z-index: 1;
+}
+.feature-icon{
+    position: relative;
+    left: 27%;
+    display: flex;
+    justify-content: center;
+    font-size: 70px;
+    border-radius: 50%;
+    color: white;
+    margin: 10px;
+    padding: 50px;
+    width: 60px;
+    height: 60px;
+    background: cadetblue;
+    z-index: 1;
+}
+
+
